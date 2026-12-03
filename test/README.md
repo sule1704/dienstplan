@@ -6,5 +6,5 @@
 Voraussetzungen: `php`, `google-chrome`, `python3` mit `websocket-client`.
 Die echten Daten außerhalb des Projekts werden nicht verwendet. Ergebnis: Zeile `ERGEBNIS: n/n bestanden`.
 
-Der Test kennt die Plan-Struktur (24 + 20 Zeilen, 16 graue Felder, 113 Felder). Wird der Plan geändert,
+Der Test kennt die Plan-Struktur (24 + 21 Zeilen, 20 graue Felder, 112 Felder). Wird der Plan geändert,
 müssen die Erwartungen in `fulltest.py` angepasst werden.

@@ -18,10 +18,12 @@ const MIN_PW  = 6;
 // rows = Zeilenanzahl (flach), locked = [Zeile, Spalte] für graue/feste Felder
 const PLAN = [
     'prunk'    => ['rows' => 24, 'locked' => [[22, 0], [22, 1], [22, 2]]],          // Austräger = fest
-    'fasching' => ['rows' => 20, 'locked' => [[1, 0], [1, 2], [2, 0], [2, 2], [3, 0], [3, 2],
+    'fasching' => ['rows' => 21, 'locked' => [[1, 0], [1, 2], [2, 0], [2, 2], [3, 0], [3, 2],
                                                [7, 0], [7, 2],
+                                               [13, 2], [14, 2],                                        // Getränke (letzte 2): Umzug
                                                [15, 1], [15, 2], [16, 1], [16, 2], [17, 1], [17, 2],   // Kuchen
-                                               [18, 0], [18, 2]]],                                      // Springer
+                                               [18, 1], [18, 2],
+                                               [19, 0], [19, 2]]],                                      // Springer
 ];
 // gültiger bcrypt-Hash eines zufälligen Passworts: gleicht die Antwortzeit bei unbekanntem Benutzer an
 const DUMMY_HASH = '$2y$10$r5JpnoO2Xr/5uH40AzdDQ.QZCdy9mSWIsWyGxuUEuSxeAeCAaJEdC';
@@ -783,8 +785,9 @@ const SHEETS = [
       { l: 'Küche',                 g: 'kueche', bg: LGREEN, n: 2 },
       { l: 'Küche Flammkuchen',     g: 'kueche', bg: GREEN, ro: [0, 2] },
       { l: 'Küche Spüle',           g: 'kueche', bg: LGREEN },
-      { l: 'Getränkeausschank',     g: 'getr',   bg: LYELLOW, n: 6 },
-      { l: 'Kuchen',                g: 'kuchen', bg: CAKE, n: 3, ro: [1, 2] },
+      { l: 'Getränkeausschank',     g: 'getr',   bg: LYELLOW, n: 4 },
+      { l: 'Getränkeausschank',     g: 'getr',   bg: LYELLOW, n: 2, ro: [2] },
+      { l: 'Kuchen',                g: 'kuchen', bg: CAKE, n: 4, ro: [1, 2] },
       { l: 'Springer',              g: 'springer', bg: PEACH, ro: [0, 2] },
       { l: 'Schliessdienst',        g: 'schluss', bg: YELLOW },
     ]
